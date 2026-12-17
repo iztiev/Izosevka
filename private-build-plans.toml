@@ -1,6 +1,6 @@
 [buildPlans.IosevkaIzosevka]
 family = "Izosevka"
-spacing = "normal"
+spacing = "term"
 serifs = "sans"
 noCvSs = false
 exportGlyphNames = true
