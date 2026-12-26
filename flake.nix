@@ -17,6 +17,8 @@
           izosevka = pkgs.iosevka.override {
             set = "Izosevka";
             privateBuildPlan = builtins.readFile ./private-build-plans.toml;
+            # npm 12 (Node 27) rejects the --targets flag in nixpkgs' iosevka build
+            nodejs_latest = pkgs.nodejs;
           };
         in
         {
